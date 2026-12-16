@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/creack/pty v1.1.24
 	github.com/spf13/cobra v1.10.2
-	github.com/yokonao/appleframeworks v0.0.0-20261205043616-12f8c88a3fc1
+	github.com/yokonao/appleframeworks v0.0.0-20261212135916-b3fb12c93ae6
 	golang.org/x/sys v0.51.0
 )
 
